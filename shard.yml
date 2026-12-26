@@ -1,0 +1,10 @@
+name: ara4620
+version: 0.1.0
+authors:
+  - allyxzs
+description: "3D Printing Planner — Local 3d printing planner with goals, tasks, deadlines and on-device reminders (ARA 4620, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4620:
+    main: src/main.cr
